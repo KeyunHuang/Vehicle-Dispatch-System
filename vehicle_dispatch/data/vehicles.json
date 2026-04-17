@@ -1,0 +1,16 @@
+[
+    {
+        "id": "42662679-f0bc-49b4-aaf2-471a8615f4fe",
+        "brand": "Toyota",
+        "model": "Supra",
+        "license_plate": "FAST-888",
+        "status": "available"
+    },
+    {
+        "id": "65b43acb-468f-42d7-bd49-e7d4f3e50ccc",
+        "brand": "A",
+        "model": "V",
+        "license_plate": "DD",
+        "status": "available"
+    }
+]

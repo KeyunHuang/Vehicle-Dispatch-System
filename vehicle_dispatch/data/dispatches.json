@@ -1,0 +1,23 @@
+[
+    {
+        "id": "83472b31-0d74-49a2-bace-c0f00c37c291",
+        "vehicle_id": "65b43acb-468f-42d7-bd49-e7d4f3e50ccc",
+        "start_time": "2026-04-17T16:13:57.130500",
+        "end_time": "2026-04-17T16:13:59.172668",
+        "status": "ended"
+    },
+    {
+        "id": "ee0bff10-cca1-4174-8c20-1b424019f379",
+        "vehicle_id": "65b43acb-468f-42d7-bd49-e7d4f3e50ccc",
+        "start_time": "2026-04-17T16:14:00.742498",
+        "end_time": "2026-04-17T16:14:04.055098",
+        "status": "ended"
+    },
+    {
+        "id": "5f966847-3518-4ba1-a3b2-e07c483561f9",
+        "vehicle_id": "42662679-f0bc-49b4-aaf2-471a8615f4fe",
+        "start_time": "2026-04-17T16:14:02.975626",
+        "end_time": "2026-04-17T16:14:04.527641",
+        "status": "ended"
+    }
+]
